@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "408756281740",
+    "firebase_url": "https://megaproject-bac9d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "megaproject-bac9d",
+    "storage_bucket": "megaproject-bac9d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408756281740:android:96dfb422709cad0d7476a9",
+        "android_client_info": {
+          "package_name": "com.example.megaproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBioU8P-sS-r4_zud365aggUnmNtleaO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

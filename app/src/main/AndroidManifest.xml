@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.megaproject">
+    <uses-permission android:name="android.permission.INTERNET"></uses-permission>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/icon1"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Base.Theme.MegaProject">
+        <activity
+            android:name=".consultation"
+            android:exported="false" />
+        <activity
+            android:name=".patientcon"
+            android:exported="false" />
+        <activity
+            android:name=".userlist"
+            android:exported="false"
+            android:parentActivityName=".patndashboard"/>
+        <activity
+            android:name=".patientProf"
+            android:exported="false"/>
+        <activity
+            android:name=".resetPtn"
+            android:exported="false"/>
+        <activity
+            android:name=".forgotPtn"
+            android:exported="false"/>
+        <activity
+            android:name=".forgotDoc"
+            android:exported="false"/>
+        <activity
+            android:name=".resetDoc"
+            android:exported="false"/>
+        <activity
+            android:name=".patndashboard"
+            android:exported="false" />
+        <activity
+            android:name=".patnlogin2"
+            android:exported="false" />
+        <activity
+            android:name=".patnlogin1"
+            android:exported="false" />
+        <activity
+            android:name=".doctprofile"
+            android:exported="false" />
+        <activity
+            android:name=".doctdashboard"
+            android:exported="false" />
+        <activity
+            android:name=".userlist2"
+            android:exported="false" />
+        <activity
+            android:name=".Doctlogin"
+            android:exported="false" />
+        <activity
+            android:name=".DocSignUp"
+            android:exported="true"/>
+        <activity
+            android:name=".Activity2"
+            android:exported="false" />
+        <activity
+            android:name=".userlist3"
+            android:exported="false" />
+        <activity
+            android:name=".userlist4"
+            android:exported="false" />
+        <activity
+            android:name=".bookinclinic"
+            android:exported="false" />
+        <activity
+            android:name=".doctorList"
+            android:exported="false" />
+        <activity
+            android:name=".ImageConsultation"
+            android:exported="false" />
+        <service android:name=".FCMNotificationService" android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:name="com.razorpay.CheckoutActivity"
+            android:exported="true">
+            <!-- Other activity attributes -->
+        </activity>
+
+        <receiver
+            android:name="com.razorpay.RzpTokenReceiver"
+            android:exported="true">
+            <!-- Other receiver attributes -->
+        </receiver>
+
+
+        <receiver android:name=".DoctorNotificationReceiver"/>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>
